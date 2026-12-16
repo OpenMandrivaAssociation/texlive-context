@@ -4,7 +4,7 @@
 Name:		texlive-%{tl_name}
 Epoch:		1
 Version:	2026~07~29.1146.A
-Release:	%{tl_revision}.1
+Release:	%{tl_revision}.2
 Summary:	The ConTeXt macro package
 Group:		Publishing
 URL:		https://www.ctan.org/tex-archive/macros/context/base
@@ -19,6 +19,8 @@ Requires:	texlive(dejavu)
 Requires:	texlive(lm)
 Requires:	texlive(lm-math)
 Provides:	texlive(%{tl_name}) = %{tl_revision}
+Provides:	texlive(%{tl_name}.bin) = %{tl_revision}
+Provides:	texlive-%{tl_name}.bin = %{EVRD}
 
 %description
 A full featured, parameter driven macro package, which fully supports
